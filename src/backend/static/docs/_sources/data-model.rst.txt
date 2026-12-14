@@ -5,7 +5,7 @@ Overview
 --------
 
 Interop DB tracks genes and strains from four collaborating databases
-(ALEdb, BiGGr, PanKB, PMKbase). Each entity is assigned a stable **UID**
+(ALEdb, BiGG, PanKB, PMKbase). Each entity is assigned a stable **UID**
 that bridges different naming conventions across sources.
 
 Entity Types
@@ -24,7 +24,7 @@ Source Databases
 ==== ========= ==============================
  ID   Name      URL
 ==== ========= ==============================
- 1    BiGGr     https://biggr.org
+ 1    BiGG      https://bigg.bio
  2    ALEdb     https://aledb.org
  3    PMKbase   https://www.pmkbase.com
  4    PanKB     https://pankb.org
