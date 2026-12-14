@@ -19,7 +19,7 @@ class InteropService:
             Aggregated results broken down per external source.
         """
         sources = {
-            "biggr": "https://biggr.org/interop-query/query-by-pair",
+            "bigg": "https://bigg.bio/interop-query/query-by-pair",
             "aledb": "https://aledb.org/interop-query/query-by-pair",
             "pankb": "https://pankb.org/interop-query/query-by-pair",
         }
@@ -60,7 +60,7 @@ class InteropService:
         """
         try:
             if source_db_id == 1:
-                return InteropService._fetch_from_biggr(entity_type_id, local_id)
+                return InteropService._fetch_from_bigg(entity_type_id, local_id)
 
             elif source_db_id == 2:
                 return InteropService._fetch_from_aledb(entity_type_id, local_id)
@@ -90,8 +90,8 @@ class InteropService:
         return InteropService._make_request(url, local_id)
 
     @staticmethod
-    def _fetch_from_biggr(entity_type_id: int, local_id: str) -> dict[str, Any]:
-        """Fetch from BiggR."""
+    def _fetch_from_bigg(entity_type_id: int, local_id: str) -> dict[str, Any]:
+        """Fetch from BiGG."""
         if entity_type_id == 1:
             endpoint = "gene"
         elif entity_type_id == 2:
@@ -99,7 +99,7 @@ class InteropService:
         else:
             return {}
 
-        url = f"https://biggr.org/interop-query/query-by-{endpoint}"
+        url = f"https://bigg.bio/interop-query/query-by-{endpoint}"
         return InteropService._make_request(url, local_id)
 
     @staticmethod
