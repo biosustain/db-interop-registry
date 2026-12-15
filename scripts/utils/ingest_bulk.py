@@ -258,7 +258,7 @@ def ingest_bulk_entities() -> None:
         {"url": "https://aledb.org", "name": "ALEdb", "genes": True, "pairs": True},
         {"url": "https://www.pmkbase.com", "name": "PMKbase", "genes": False, "pairs": False},
         {"url": "https://pankb.org", "name": "PanKB", "genes": True, "pairs": True},
-        {"url": "https://biggr.org", "name": "BiGGr", "genes": True, "pairs": True},
+        {"url": "https://bigg.bio", "name": "BiGG", "genes": True, "pairs": True},
     ]
 
     session = get_session()

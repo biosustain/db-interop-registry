@@ -32,7 +32,7 @@ Retrieve a gene or strain by local ID or UID.
           "data": {}
         },
         {
-          "source_db": "BiGGr",
+          "source_db": "BiGG",
           "local_id": "b3987",
           "data": {}
         }
@@ -75,7 +75,7 @@ Query a gene-strain pair across all source databases.
           "data": {"mutations": [], "count": 0}
         },
         {
-          "source": "biggr",
+          "source": "bigg",
           "data": {}
         },
         {

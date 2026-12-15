@@ -9,7 +9,14 @@ from pathlib import Path
 import pytest
 from dotenv import dotenv_values
 
-from backend.interop.models import AuditLog, Entity, Mapping, SourceDb, Synonym, Registry
+from backend.interop.models import (
+    AuditLog,
+    Entity,
+    Mapping,
+    Registry,
+    SourceDb,
+    Synonym,
+)
 
 
 @pytest.mark.integration
@@ -56,7 +63,7 @@ def test_ingest_example_file_populates_db(db):
     source_aledb = SourceDb(db_name="ALEdb")
     source_pankb = SourceDb(db_name="PanKB")
     source_pmk = SourceDb(db_name="PMKbase")
-    source_bigg = SourceDb(db_name="BiGGr")
+    source_bigg = SourceDb(db_name="BiGG")
     script_session.add_all([gene_entity, strain_entity, source_aledb, source_pankb, source_pmk, source_bigg])
     script_session.flush()
 

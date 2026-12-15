@@ -26,7 +26,7 @@ Use when starting from an empty database or after destructive test runs.
    ```
 2) This creates all required tables and seeds lookup values:
    - `entity`: `gene`, `strain`
-   - `source_db`: `Bigg`, `ALEdb`, `PMKbase`, `Pankb`
+   - `source_db`: `BiGG`, `ALEdb`, `PMKbase`, `Pankb`
 3) The command is idempotent; running it multiple times is safe.
 
 ## Ingest from file
@@ -56,7 +56,7 @@ Use when syncing publicly exposed partner datasets.
    - `https://aledb.org/interop-query/strains` and `/genes`
    - `https://www.pmkbase.com/interop-query/strains`
    - `https://pankb.org/interop-query/{strains|genes}`
-   - `https://biggr.org/interop-query/{strains|genes}`
+   - `https://bigg.bio/interop-query/{strains|genes}`
 2) Execute:
    ```bash
    python interop_utils.py --ingest-bulk
