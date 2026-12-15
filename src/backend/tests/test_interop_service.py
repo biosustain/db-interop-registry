@@ -7,7 +7,7 @@ from backend.interop.services.interop import InteropService
 @pytest.mark.parametrize(
     ("source_id", "method_name"),
     [
-        (1, "_fetch_from_biggr"),
+        (1, "_fetch_from_bigg"),
         (2, "_fetch_from_aledb"),
         (3, "_fetch_from_pmkbase"),
         (4, "_fetch_from_pankb"),
@@ -37,7 +37,7 @@ def test_fetch_attributes_wraps_http_errors(monkeypatch):
     def raise_error(entity_type_id: int, local_id: str):
         raise httpx.HTTPError("boom")
 
-    monkeypatch.setattr(InteropService, "_fetch_from_biggr", staticmethod(raise_error))
+    monkeypatch.setattr(InteropService, "_fetch_from_bigg", staticmethod(raise_error))
 
     result = InteropService.fetch_attributes(1, 1, "ID-1")
 
@@ -47,7 +47,7 @@ def test_fetch_attributes_wraps_http_errors(monkeypatch):
 @pytest.mark.parametrize(
     ("method_name", "prefix"),
     [
-        ("_fetch_from_biggr", "https://biggr.org/interop-query/query-by-"),
+        ("_fetch_from_bigg", "https://bigg.bio/interop-query/query-by-"),
         ("_fetch_from_aledb", "https://aledb.org/interop-query/query-by-"),
         ("_fetch_from_pmkbase", "https://pmkbase.com/interop-query/query-by-"),
         ("_fetch_from_pankb", "https://pankb.org/interop-query/query-by-"),
@@ -74,7 +74,7 @@ def test_backend_fetches_call_make_request(monkeypatch, method_name, prefix, ent
 @pytest.mark.parametrize(
     "method_name",
     [
-        "_fetch_from_biggr",
+        "_fetch_from_bigg",
         "_fetch_from_aledb",
         "_fetch_from_pmkbase",
         "_fetch_from_pankb",
@@ -174,7 +174,7 @@ def test_fetch_pair_attributes_collects_results(monkeypatch):
 
     assert result["gene"] == "GENE-1"
     assert result["strain"] == "STRAIN-9"
-    assert {entry["source"] for entry in result["sources"]} == {"biggr", "aledb", "pankb"}
+    assert {entry["source"] for entry in result["sources"]} == {"bigg", "aledb", "pankb"}
     assert all(entry["data"]["gene"] == "GENE-1" for entry in result["sources"])
 
 
