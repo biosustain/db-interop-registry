@@ -13,7 +13,7 @@ This SOP covers repeatable operations for loading, inspecting, and cleaning regi
   - `CONNECTION_MODE` set to `azure` or `local`.
   - For Azure: `DB_HOST`, `DB_NAME`, `DB_USERNAME`, `KEYVAULT_NAME`, `KEYVAULT_SECRET_NAME` set and your identity has Key Vault and DB access.
   - For local: `LOCAL_DB_*` values populated.
-- Network reachability to the target DB and, for bulk ingest, to source APIs (ALEdb, PMKbase, Pankb, BiGG).
+- Network reachability to the target DB and, for bulk ingest, to source APIs (ALEdb, PMkbase, Pankb, BiGG).
 - Input files staged:
   - Ingest JSON shaped like `scripts/examples/example_ingest.json`.
   - Cleanup JSON shaped like `scripts/examples/example_cleanup.json`.
@@ -26,7 +26,7 @@ Use when starting from an empty database or after destructive test runs.
    ```
 2) This creates all required tables and seeds lookup values:
    - `entity`: `gene`, `strain`
-   - `source_db`: `BiGG`, `ALEdb`, `PMKbase`, `Pankb`
+   - `source_db`: `BiGG`, `ALEdb`, `PMkbase`, `Pankb`
 3) The command is idempotent; running it multiple times is safe.
 
 ## Ingest from file

@@ -68,7 +68,7 @@ def init_db() -> None:
             session.add(Entity(name=name))
 
     # Seed common source DBs (idempotent)
-    required_sources = ["BiGG", "ALEdb", "PMKbase", "PanKB"]
+    required_sources = ["BiGG", "ALEdb", "PMkbase", "PanKB"]
     for db_name in required_sources:
         if not session.query(SourceDb).filter(SourceDb.db_name == db_name).first():
             session.add(SourceDb(db_name=db_name))

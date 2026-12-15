@@ -38,7 +38,7 @@ The `--list` flag prints the current registry contents. `--ingest-bulk` ingests 
   ```bash
   python scripts/interop_utils.py --init-db
   ```
-  This command creates all tables and seeds the `entity` table (`gene`, `strain`) and the `source_db` table (`Bigg`, `ALEdb`, `PMKbase`, `Pankb`). It is idempotent and safe to run multiple times.
+  This command creates all tables and seeds the `entity` table (`gene`, `strain`) and the `source_db` table (`Bigg`, `ALEdb`, `PMkbase`, `Pankb`). It is idempotent and safe to run multiple times.
 
 ## FAQ
 - How does ingest work?

@@ -256,7 +256,7 @@ def ingest_bulk_entities() -> None:
     # Define source databases
     sources = [
         {"url": "https://aledb.org", "name": "ALEdb", "genes": True, "pairs": True},
-        {"url": "https://www.pmkbase.com", "name": "PMKbase", "genes": False, "pairs": False},
+        {"url": "https://www.pmkbase.com", "name": "PMkbase", "genes": False, "pairs": False},
         {"url": "https://pankb.org", "name": "PanKB", "genes": True, "pairs": True},
         {"url": "https://bigg.bio", "name": "BiGG", "genes": True, "pairs": True},
     ]
