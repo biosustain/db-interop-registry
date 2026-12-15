@@ -5,7 +5,7 @@ Python client and CLI for the [Interop DB](https://interopdb-staging-f-ca.salmon
 Interop DB is a federated registry that assigns unified identifiers to genes and strains across multiple biological databases, enabling cross-database queries with a single search. It integrates data from:
 
 - **[ALEdb](https://aledb.org)** -- Adaptive Laboratory Evolution Database
-- **[BiGGr](https://biggr.org)** -- Knowledgebase of genome-scale metabolic network reconstructions
+- **[BiGG](https://bigg.bio)** -- Knowledgebase of genome-scale metabolic network reconstructions
 - **[PanKB](https://pankb.org)** -- Pangenome Knowledge Base
 - **[PMkbase](https://www.pmkbase.com)** -- Phenotype MicroArray Knowledge Base
 

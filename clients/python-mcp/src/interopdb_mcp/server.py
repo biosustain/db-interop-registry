@@ -1,6 +1,7 @@
 """MCP server exposing InteropDB Registry tools."""
 
 import json
+
 import httpx
 from fastmcp import FastMCP
 
@@ -12,7 +13,7 @@ mcp = FastMCP(
     instructions=(
         "You are a helpful assistant for querying the Interop DB Registry. "
         "Interop DB assigns unified identifiers to genes and strains across "
-        "ALEdb, BiGGr, PanKB, and PMkbase, enabling cross-database queries."
+        "ALEdb, BiGG, PanKB, and PMkbase, enabling cross-database queries."
     ),
 )
 
@@ -33,7 +34,7 @@ def get_gene(identifier: str) -> str:
         identifier: Gene local ID (e.g. "rpoB") or UID (e.g. "G-6EE9A9CD8006").
 
     Returns the full registry item with local_id, uid, entity_type, and
-    attributes from all source databases (ALEdb, BiGGr, PanKB).
+    attributes from all source databases (ALEdb, BiGG, PanKB).
     """
     try:
         result = _get(f"/gene/{identifier}")
@@ -52,7 +53,7 @@ def get_strain(identifier: str) -> str:
         identifier: Strain local ID (e.g. "511145") or UID (e.g. "S-6AC722234E99").
 
     Returns the full registry item with local_id, uid, entity_type, and
-    attributes from all source databases (ALEdb, BiGGr, PanKB, PMkbase).
+    attributes from all source databases (ALEdb, BiGG, PanKB, PMkbase).
     """
     try:
         result = _get(f"/strain/{identifier}")
@@ -72,7 +73,7 @@ def get_pair(gene_id: str, strain_id: str) -> str:
         strain_id: Strain local ID or UID.
 
     Returns the pair result with gene, strain, and sources list containing
-    data from each database (ALEdb, BiGGr, PanKB).
+    data from each database (ALEdb, BiGG, PanKB).
     """
     try:
         result = _get(f"/pair/{gene_id},{strain_id}")
